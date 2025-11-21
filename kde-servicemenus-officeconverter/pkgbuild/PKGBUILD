@@ -5,13 +5,13 @@ pkgdesc="KDE service menus for converting documents from dolphin"
 depends=('libreoffice' 'dolphin' 'kdialog' )
 # makedepends=('')
 # conflicts=('')
-pkgver=$(date +%y.%m.%d)
-pkgrel=$(date +%H%M)
+pkgver=24.05.13
+pkgrel=1521
 arch=('any')
 license=('GPL3')
 url="https://github.com/biglinux/$pkgname"
 provides=("$pkgname")
-source=("git+${url}.git")
+source=("git+${url}.git#branch=stable-2024-05-13")
 md5sums=('SKIP')
 if [ -e "${pkgname}.install" ];then
     install=${pkgname}.install
